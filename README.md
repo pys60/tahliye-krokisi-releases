@@ -109,6 +109,8 @@ Program açılışta yeni sürümü otomatik kontrol eder ve indirir.
 - **Trafik planı menüsü:** forklift/araç yolu (**sarı**), yürüyüş yolu (**yeşil**), yol, forklift, **hız limiti**, yaya ve trafik işaretleri
 - **Ok ucu ekleme:** çizgi, yay, yol ve tahliye yönü öğelerine ok ucu (yok / sonda / iki uçta)
 - **Tahliye yönü oku etiketi** ve **ilk yardım (hilal)** alternatifi
+- **Odalara kapı ekleme:** oda seçilip **Kapı ekle** ile duvara tıklanır; kapı otomatik hizalanır
+- **Hız limiti değeri düzenlenebilir:** hız tabelasındaki sayı panelden değiştirilir
 - PDF ve DXF çıktısı, yazdırma önizlemesi, arka plan görseli
 
 ## Sistem gereksinimleri
