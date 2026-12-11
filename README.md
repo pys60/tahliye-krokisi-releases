@@ -14,6 +14,10 @@
 
 ---
 
+> ⚠️ **v1.0.5 ve öncesini kullanıyorsanız:** Güncelleme sunucusu değişti; bir defaya mahsus **v1.0.6'yı elle** kurmanız gerekir. Sonrasında otomatik güncelleme yeniden çalışır. Ayrıntılar: **[Duyuru →](DUYURU.md)**
+
+---
+
 ## Ekran görüntüleri
 
 **Çizim araçları ve plan görünümü**
