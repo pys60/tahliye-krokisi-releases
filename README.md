@@ -81,6 +81,14 @@ tek elden, hızlı ve standartlara uygun şekilde çizip belgelendirmesini sağl
    **macOS:** `.dmg` dosyasını açıp uygulamayı *Applications* klasörüne sürükleyin.
 3. macOS sürümü imzasız olduğundan ilk açılışta uygulamaya **sağ tıklayıp › Aç** seçin.
 
+> **macOS — "uygulama hasarlı / geliştirici doğrulanamadı" hatası:** Sürüm notarize edilmediği için macOS karantina uyarısı verir. Uygulamayı *Applications* klasörüne taşıdıktan sonra **Terminal**'de aşağıdaki komutu çalıştırıp yeniden açın:
+>
+> ```bash
+> xattr -cr "/Applications/Tahliye Krokisi Hazırlayıcı.app"
+> ```
+>
+> Sonra uygulamaya sağ tıklayıp **Aç** seçin. (Bu adım yalnızca macOS için gereklidir.)
+
 ## Güncelleme
 
 Program açılışta yeni sürümü otomatik kontrol eder ve indirir.
@@ -98,6 +106,9 @@ Program açılışta yeni sürümü otomatik kontrol eder ve indirir.
 - **Son Dosyalar:** son kaydedilen / açılan dosyalara hızlı erişim
 - **Türkçe / English:** başlık çubuğundaki TR/EN düğmesiyle arayüz dili; araçlar, menüler ve 66 ISO sembol adı dahil
 - **Çift çizgi duvarlar:** duvarlar çift çizgi olarak çizilir; planda kolayca ayırt edilir
+- **Trafik planı menüsü:** forklift/araç yolu (**sarı**), yürüyüş yolu (**yeşil**), yol, forklift, **hız limiti**, yaya ve trafik işaretleri
+- **Ok ucu ekleme:** çizgi, yay, yol ve tahliye yönü öğelerine ok ucu (yok / sonda / iki uçta)
+- **Tahliye yönü oku etiketi** ve **ilk yardım (hilal)** alternatifi
 - PDF ve DXF çıktısı, yazdırma önizlemesi, arka plan görseli
 
 ## Sistem gereksinimleri
