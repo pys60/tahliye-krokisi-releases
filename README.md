@@ -14,6 +14,33 @@
 
 ---
 
+## Ekran görüntüleri
+
+**Çizim araçları ve plan görünümü**
+
+![Giriş sekmesi ve örnek plan](screenshots/01-giris.png)
+
+**Gıda güvenliği: akışlar, KKN / OPRP / GHP ve risk bölgeleri**
+
+![Gıda güvenliği sekmesi](screenshots/02-gida-guvenligi.png)
+
+**ISO 7010 güvenlik sembolleri galerisi**
+
+![ISO 7010 sembolleri](screenshots/03-iso-7010-sembolleri.png)
+
+## Kısa kullanım rehberi
+
+1. **Plan oluşturun.** Soldaki **PLANLAR** panelinden `+ Bina` ve `+ Kat` ile yapı ve kat ekleyin. Çizim seçili kat üzerinde yapılır.
+2. **Çizim yapın.** **Giriş** sekmesindeki araçlardan birini seçin (Oda, Duvar, Yol, Merdiven, ...) ve tuval üzerine sürükleyin. `Seç` aracı ile nesneleri taşıyıp boyutlandırın.
+3. **Sembol ve ölçü ekleyin.** **Ekle** sekmesinden Acil çıkış, Toplanma, Yangın tüpü, Kapı, Ölçü vb. ekleyin; tüm semboller için **Simgeler** galerisini kullanın (ISO 7010 dahil).
+4. **Gıda güvenliği.** **Gıda** sekmesinden personel / ürün / atık / su / hammadde **akış oklarını**, **KKN (CCP)**, **OPRP**, **GHP** noktalarını ve **riskli bölgeleri** (yüksek / düşük / kirli) yerleştirin.
+5. **Düzenleyin.** Bir nesneyi seçince sağdaki **Biçim** panelinden renk, yazı, ölçü, yön ve dönüş ayarlarını yapın. Metni değiştirmek için etikete çift tıklayın.
+6. **Hazır şablon.** **Şablonlar** düğmesinden Küçük / Orta / Büyük İşletme örnek yerleşimlerini tek tıkla ekleyin.
+7. **Kaydedin ve paylaşın.** **Dosya** sekmesinden `Kaydet` (JSON), `PDF`, `DXF`, `SVG` dışa aktarın veya `Yazdır` ile çıktı alın.
+8. **Güncelleme.** Program açılışta yeni sürümü otomatik kontrol eder.
+
+> **Kısayollar:** `Ctrl+Z` geri al · `Ctrl+Y` ileri al · `Ctrl+C/V` kopyala-yapıştır · `Delete` sil · Fare tekerleği ile yakınlaştır
+
 ## İndirme
 
 | İşletim sistemi | Dosya | Açıklama |
@@ -38,9 +65,9 @@ Program açılışta yeni sürümü otomatik kontrol eder ve indirir.
 ## Özellikler
 
 - Office tarzı şerit menü; açık / koyu / kontrast temaları
-- 66 ISO 7010 piktogramı (kategorili: E, F, W, M, P)
+- 66 ISO 7010 piktogramı (kategorili: Acil durum, Yangın, Uyarı, Zorunlu, Yasak)
 - Kurum › bina › kat ağacı ve genel bakış
-- Gıda güvenliği: akış okları, KKN / OPRP / GHP, taralı bölgeler
+- Gıda güvenliği: akış okları, KKN / OPRP / GHP, taralı risk bölgeleri
 - Ölçekli ölçüler, Z / L açılı oklar, şablon kütüphanesi
 - PDF ve DXF çıktısı, yazdırma önizlemesi, arka plan görseli
 
@@ -52,3 +79,9 @@ Program açılışta yeni sürümü otomatik kontrol eder ve indirir.
 ## Geliştirici
 
 Mesut Deniz · info@renasakademi.com
+
+---
+
+## Sürüm notları
+
+Her sürümün notları ilgili sürüm sayfasında listelenir: **[Releases](https://github.com/pys60/tahliye-krokisi-releases/releases)**
