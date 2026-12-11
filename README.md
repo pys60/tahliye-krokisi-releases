@@ -61,6 +61,7 @@ tek elden, hızlı ve standartlara uygun şekilde çizip belgelendirmesini sağl
 8. **Hazır şablon.** **Şablonlar** düğmesinden Küçük / Orta / Büyük İşletme örnek yerleşimlerini tek tıkla ekleyin.
 8. **Kaydedin, paylaşın, geri dönün.** **Dosya** sekmesinden `Kaydet` (JSON), `PDF`, `DXF`, `SVG` dışa aktarın veya `Yazdır` ile çıktı alın. `Son Dosyalar` ile son kaydettiğiniz / açtığınız dosyaları tek tıkla yeniden açın.
 9. **Güncelleme.** Program açılışta yeni sürümü otomatik kontrol eder.
+10. **Dil değiştirin.** Başlık çubuğundaki **TR / EN** düğmesiyle arayüz dilini değiştirin.
 
 > **Kısayollar:** `Ctrl+Z` geri al · `Ctrl+Y` ileri al · `Ctrl+C/V` kopyala-yapıştır · `Delete` sil · Fare tekerleği ile yakınlaştır
 
@@ -95,6 +96,8 @@ Program açılışta yeni sürümü otomatik kontrol eder ve indirir.
 - **Antet (başlık):** hazır antetler (Yerleşim Planı, Acil Durum Tahliye Planı, Gıda Güvenliği Yerleşim Şeması, BRCGS/IFS...) ve tam düzenlenebilir başlık alanları
 - **Yangın tüpleri:** otomatik numaralandırma ve tür bazlı takip listesi (CO₂, Kuru Kimyevi Toz, Köpük, Su, Diğer)
 - **Son Dosyalar:** son kaydedilen / açılan dosyalara hızlı erişim
+- **Türkçe / English:** başlık çubuğundaki TR/EN düğmesiyle arayüz dili; araçlar, menüler ve 66 ISO sembol adı dahil
+- **Çift çizgi duvarlar:** duvarlar çift çizgi olarak çizilir; planda kolayca ayırt edilir
 - PDF ve DXF çıktısı, yazdırma önizlemesi, arka plan görseli
 
 ## Sistem gereksinimleri
