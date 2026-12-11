@@ -18,6 +18,15 @@
 
 ---
 
+## Tanıtım
+
+**Tahliye Krokisi Hazırlayıcı**, işletmelerin **acil durum tahliye planlarını** ve **gıda güvenliği yerleşim şemalarını**
+tek elden, hızlı ve standartlara uygun şekilde çizip belgelendirmesini sağlayan bir masaüstü programıdır.
+
+- **Kimler için:** İSG uzmanları, gıda güvenliği / kalite yöneticileri (BRCGS, IFS, ISO 22000), tesis yöneticileri ve danışmanlar.
+- **Ne kazandırır:** ISO 7010 sembollerle hızlı plan çizimi; denetimlerde istenen **akış yönleri ve KKN / OPRP / GHP** işaretlemeleri; tek tıkla PDF / DXF çıktısı ve baskıya hazır görünüm.
+- **Kurulumu kolay:** İndir, kur, çizmeye başla. Çevrimdışı çalışır.
+
 ## Ekran görüntüleri
 
 **Çizim araçları ve plan görünümü**
@@ -79,6 +88,15 @@ Program açılışta yeni sürümü otomatik kontrol eder ve indirir.
 
 - Windows 10 / 11 (64-bit) veya macOS 11 Big Sur ve üzeri
 - 200 MB boş disk alanı
+
+## Sık Sorulan Sorular
+
+- **Ücretli mi?** Hayır, program ücretsizdir.
+- **İnternet gerekli mi?** Hayır; program çevrimdışı çalışır. İnternet yalnızca otomatik güncelleme için kullanılır.
+- **Planlarım nerede saklanır?** Bilgisayarınızda saklanır ve güncelleme kurulumunda silinmez. `Dosya › Kaydet` ile JSON olarak yedekleyebilirsiniz.
+- **DWG dosyası açılıyor mu?** Doğrudan açılmaz; DWG'yi DXF'e çevirip `Dosya › DXF İçe Aktar` ile alabilirsiniz.
+- **Eski bir sürümdeyim, güncellenmiyor.** v1.0.5 ve öncesi için bir defaya mahsus elle kurulum gerekir: **[Duyuru →](DUYURU.md)**
+- **macOS "hasarlı / geliştirici doğrulanamadı" diyor.** Uygulamaya sağ tıklayıp **Aç** seçin (sürüm imzasızdır).
 
 ## Geliştirici
 
