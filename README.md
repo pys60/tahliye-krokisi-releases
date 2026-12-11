@@ -57,7 +57,8 @@ tek elden, hızlı ve standartlara uygun şekilde çizip belgelendirmesini sağl
 4. **Gıda güvenliği.** **Gıda** sekmesinden personel / ürün / atık / su / hammadde **akış oklarını**, **KKN (CCP)**, **OPRP**, **GHP** noktalarını ve **riskli bölgeleri** (yüksek / düşük / kirli) yerleştirin.
 5. **Yangın tüplerini takip edin.** **Ekle › Yangın tüpü** ile plana ekleyin; her tüpe **otomatik numara** verilir ve üzerinde numara rozeti görünür. **Yangın tüpü listesi** düğmesinden tüm tüpleri **numara, tür (CO₂, Kuru Kimyevi Toz, Köpük, Su, Diğer), konum ve plana** göre görüp düzenleyin; `Git` ile ilgili plana gidin, `Yeniden Numaralandır` ile sıralayın, `Listeyi Kopyala` ile Excel'e yapıştırın.
 6. **Düzenleyin.** Bir nesneyi seçince sağdaki **Biçim** panelinden renk, yazı, ölçü, yön ve dönüş ayarlarını yapın. Metni değiştirmek için etikete çift tıklayın.
-7. **Hazır şablon.** **Şablonlar** düğmesinden Küçük / Orta / Büyük İşletme örnek yerleşimlerini tek tıkla ekleyin.
+7. **Antet seçin / düzenleyin.** **Sayfa Düzeni › Antet** menüsünden hazır bir başlık seçin (ör. *Yerleşim Planı*) veya **Antet düzenle** ile başlığı ve tüm başlık alanlarını (bina/kat etiketi, açıklamalar, acil telefonlar, alt not) kendiniz yazın.
+8. **Hazır şablon.** **Şablonlar** düğmesinden Küçük / Orta / Büyük İşletme örnek yerleşimlerini tek tıkla ekleyin.
 8. **Kaydedin, paylaşın, geri dönün.** **Dosya** sekmesinden `Kaydet` (JSON), `PDF`, `DXF`, `SVG` dışa aktarın veya `Yazdır` ile çıktı alın. `Son Dosyalar` ile son kaydettiğiniz / açtığınız dosyaları tek tıkla yeniden açın.
 9. **Güncelleme.** Program açılışta yeni sürümü otomatik kontrol eder.
 
@@ -91,6 +92,7 @@ Program açılışta yeni sürümü otomatik kontrol eder ve indirir.
 - Kurum › bina › kat ağacı ve genel bakış
 - Gıda güvenliği: akış okları, KKN / OPRP / GHP, taralı risk bölgeleri
 - Ölçekli ölçüler, Z / L açılı oklar, şablon kütüphanesi
+- **Antet (başlık):** hazır antetler (Yerleşim Planı, Acil Durum Tahliye Planı, Gıda Güvenliği Yerleşim Şeması, BRCGS/IFS...) ve tam düzenlenebilir başlık alanları
 - **Yangın tüpleri:** otomatik numaralandırma ve tür bazlı takip listesi (CO₂, Kuru Kimyevi Toz, Köpük, Su, Diğer)
 - **Son Dosyalar:** son kaydedilen / açılan dosyalara hızlı erişim
 - PDF ve DXF çıktısı, yazdırma önizlemesi, arka plan görseli
